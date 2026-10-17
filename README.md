@@ -31,7 +31,7 @@ I am especially interested in work where the central result is a mechanism or a 
 ## Research software and reproducibility
 
 - **[Scientific Manuscript Audit](https://github.com/KangqiaoLiu/scientific-manuscript-audit)** — a claim-centered audit workflow for Codex and Claude Code, with synthetic evaluation cases and automated validation.
-- **[Advanced Quantum Mechanics — interactive course](https://kangqiaoliu.github.io/courses/advanced-quantum-mechanics/companion/)** — open graduate lecture notes and 35 browser-based physics investigations, combining explicit derivations, reproducible numerical checks, and questions for independent, AI-assisted scientific learning. [Lecture notes (PDF)](https://kangqiaoliu.github.io/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf) · [Source](https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note).
+- **[Advanced Quantum Mechanics](https://kangqiaoliu.github.io/courses/advanced-quantum-mechanics/companion/)** — English graduate notes and 35 interactive physics investigations with reproducible numerical checks and AI-assisted study questions. [PDF](https://kangqiaoliu.github.io/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf) · [Source](https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note).
 - **[Two-Qubit Daemonic Ergotropy](https://github.com/KangqiaoLiu/Daemonic_ergotropy_twoqubit)** — code and numerical outputs for reproducing analytical and numerical results in quantum-information thermodynamics.
 
 ## Elsewhere
