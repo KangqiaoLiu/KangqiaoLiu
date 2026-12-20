@@ -37,3 +37,7 @@ I am especially interested in work where the central result is a mechanism or a 
 ## Elsewhere
 
 [Personal website](https://kangqiaoliu.github.io/) · [AI Research CV](https://kangqiaoliu.github.io/ai-cv/) · [AI Research CV (PDF)](https://kangqiaoliu.github.io/files/Kangqiao_Liu_AI_Research_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-4014-5728)
+
+## License
+
+The original profile text and author-created graphics are available under [MITNC-1.0](LICENSE). Third-party materials and linked publications retain their respective rights and licenses.
